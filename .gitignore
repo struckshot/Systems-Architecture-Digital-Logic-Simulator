@@ -1,0 +1,40 @@
+# ---- Build outputs ----
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+logic_sim
+logic_sim_asan
+logic_simulator
+logic_simulator.exe
+build/
+bin/
+cmake-build-*/
+
+# ---- CMake (generated, not the hand-written top-level Makefile) ----
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# ---- IDE / editor ----
+.vscode/
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Sanitizer / debug artifacts ----
+*.dSYM/
+*.pdb
+core
